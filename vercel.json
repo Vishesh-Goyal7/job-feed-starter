@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "frontend",
+  "functions": {
+    "api/*.py": {
+      "includeFiles": "{jobfeed/**,data/jobs.json}",
+      "excludeFiles": "{frontend/**,tests/**,.github/**,.pytest_cache/**,**/__pycache__/**,**/*.md}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/jobs",
+      "destination": "/api/jobs"
+    },
+    {
+      "source": "/cities",
+      "destination": "/api/cities"
+    }
+  ]
+}

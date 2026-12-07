@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore fictional early-career opportunities. Filter the fresher job feed by city and role.">
+  <title>First Step — Fresher job feed</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="brand" href="/" aria-label="First Step home"><span class="brand-mark" aria-hidden="true">fs.</span>first step<span class="brand-dot">.</span></a><span class="header-label">Small beginnings. Big possibilities.</span><span class="demo-badge">Demo job board</span></header>
+  <main>
+    <section class="hero" aria-labelledby="heading">
+      <div class="hero-copy"><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h1 id="heading">Big ambitions.<br><span>Your first step.</span></h1><p class="intro">Explore opportunities that welcome freshers.<br class="desktop-break"> Find a role, pick a city, and see what’s possible.</p><div class="hero-tags"><span>0–1 years minimum experience</span><span>Internships welcome</span></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="art-star">✳</span><div class="step step-one"></div><div class="step step-two"></div><div class="step step-three"></div><div class="art-caption">ROOM TO GROW.</div></div>
+    </section>
+    <section class="feed-section" aria-labelledby="feed-heading">
+      <div class="section-heading"><div><p class="eyebrow">THE OPPORTUNITY BOARD</p><h2 id="feed-heading">Find your starting point</h2></div><span class="sort-label">Newest first</span></div>
+      <form id="filters" class="filters" role="search" aria-label="Filter jobs"><div class="field search-field"><label for="query">What do you want to do?</label><input id="query" name="q" type="search" placeholder="Try analyst, developer, intern…" autocomplete="off"></div><div class="field city-field"><label for="city">Where do you want to work?</label><select id="city" name="city"><option value="">All locations</option></select></div><button class="search-button" type="submit">Find opportunities</button></form>
+      <div class="results-toolbar"><p id="result-count" role="status" aria-live="polite">Loading opportunities…</p><button id="clear" type="button" class="text-button" hidden>Clear filters</button></div>
+      <div id="jobs" class="jobs" aria-busy="true"></div>
+      <div id="message" class="message" hidden><span class="message-icon" aria-hidden="true">✳</span><h3 id="message-title"></h3><p id="message-text"></p><button id="message-action" class="secondary-button" type="button">Try again</button></div>
+      <button id="show-more" class="secondary-button show-more" type="button" hidden>Show more opportunities</button>
+    </section>
+    <aside class="footnote"><strong>A little context before you explore.</strong><p>This is a hiring-task demo with fictional companies and example job links. Eligibility follows each post’s experience field, even when its title sounds senior.</p></aside>
+  </main>
+  <footer><a class="footer-brand" href="/">first step.</a><span>A starting point, not a finish line.</span><span>Fictional data · November 2026</span></footer>
+</body>
+</html>
